@@ -1,0 +1,6 @@
+{
+  "name": "FreshKeep",
+  "description": "Hệ thống Giám sát & Quản lý Tủ lạnh Thông minh tích hợp Trợ lý AI phân tích dinh dưỡng và lên thực đơn hàng tuần.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
